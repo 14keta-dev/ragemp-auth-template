@@ -1,6 +1,6 @@
 {
-    "name": "rage-gm",
-    "version": "1.0.0",
+    "name": "ragemp-auth-template",
+    "version": "0.0.1",
     "private": true,
     "scripts": {
         "dev": "concurrently -n cef,client,server -c cyan,blue,gray \"pnpm --filter cef dev\" \"pnpm --filter client dev\" \"pnpm --filter server dev\"",
@@ -41,8 +41,8 @@
             "esbuild"
         ]
     },
-    "author": "meolex",
-    "license": "ISC",
+    "author": "keta",
+    "license": "MIT",
     "devDependencies": {
         "concurrently": "^10.0.7"
     },

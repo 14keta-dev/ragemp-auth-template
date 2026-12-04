@@ -1,9 +1,10 @@
 {
   "name": "api",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Nest TypeScript starter repository",
   "private": true,
   "license": "MIT",
+  "author": "keta",
   "scripts": {
     "build": "nest build",
     "deploy": "nest deploy",

@@ -1,6 +1,6 @@
 {
   "name": "server",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "scripts": {
     "dev": "vite build --watch --mode development",
     "build": "vite build --mode production",
@@ -10,8 +10,8 @@
     "db:mig": "npx drizzle-kit migrate",
     "db:studio": "npx drizzle-kit studio"
   },
-  "author": "meolex",
-  "license": "ISC",
+  "author": "keta",
+  "license": "MIT",
   "devDependencies": {
     "@ragempcommunity/types-server": "^2.1.9",
     "@trivago/prettier-plugin-sort-imports": "^6.0.2",
