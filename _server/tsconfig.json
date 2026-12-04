@@ -1,0 +1,15 @@
+{
+  "extends": "../_shared/tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["types-server", "node"],
+    "typeRoots": ["./node_modules/@types", "./typings", "./node_modules/@ragempcommunity"],
+    "paths": {
+      "@/shared": ["../_shared/index.ts"],
+      "@/shared/*": ["../_shared/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src", "typings", "../_shared", "src/index.ts", "index.d.ts"],
+  "exclude": ["node_modules", "dist"]
+}

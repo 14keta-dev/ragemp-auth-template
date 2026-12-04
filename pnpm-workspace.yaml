@@ -1,0 +1,11 @@
+packages:
+  - "_client"
+  - "_server"
+  - "_cef"
+  - "_api"
+
+onlyBuiltDependencies:
+  - "@swc/core"
+  - esbuild
+  - "@parcel/watcher"
+  - "@scarf/scarf"

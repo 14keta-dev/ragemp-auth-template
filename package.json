@@ -1,0 +1,50 @@
+{
+    "name": "rage-gm",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently -n cef,client,server -c cyan,blue,gray \"pnpm --filter cef dev\" \"pnpm --filter client dev\" \"pnpm --filter server dev\"",
+        "dev:client": "pnpm --filter client dev",
+        "dev:server": "pnpm --filter server dev",
+        "dev:cef": "pnpm --filter cef dev",
+        "dev:api": "pnpm --filter api run start:dev",
+        "build": "pnpm -r build",
+        "lint": "pnpm -r lint",
+        "api:start": "pnpm --filter api run start",
+        "api:start:dev": "pnpm --filter api run start:dev",
+        "api:start:debug": "pnpm --filter api run start:debug",
+        "api:start:prod": "pnpm --filter api run start:prod",
+        "api:build": "pnpm --filter api run build",
+        "api:deploy": "pnpm --filter api run deploy",
+        "api:format": "pnpm --filter api run format",
+        "api:lint": "pnpm --filter api run lint",
+        "api:test": "pnpm --filter api run test",
+        "api:test:watch": "pnpm --filter api run test:watch",
+        "api:test:cov": "pnpm --filter api run test:cov",
+        "api:test:debug": "pnpm --filter api run test:debug",
+        "api:test:e2e": "pnpm --filter api run test:e2e",
+        "api:db:push": "pnpm --filter api run db:push",
+        "api:db:gen": "pnpm --filter api run db:gen",
+        "api:db:mig": "pnpm --filter api run db:mig",
+        "api:db:studio": "pnpm --filter api run db:studio",
+        "api:email": "pnpm --filter api run email",
+        "docker:db:build": "docker build -t rage-db -f docker/db/Dockerfile docker/db",
+        "docker:db:start": "docker start rage-db",
+        "docker:db:stop": "docker stop rage-db",
+        "docker:db:logs": "docker logs -f rage-db",
+        "dev:all": "concurrently -n api,cef,client,server -c yellow,cyan,blue,gray \"pnpm --filter api run start:dev\" \"pnpm --filter cef dev\" \"pnpm --filter client dev\" \"pnpm --filter server dev\""
+    },
+    "pnpm": {
+        "onlyBuiltDependencies": [
+            "@swc/core",
+            "@parcel/watcher",
+            "esbuild"
+        ]
+    },
+    "author": "meolex",
+    "license": "ISC",
+    "devDependencies": {
+        "concurrently": "^10.0.7"
+    },
+    "packageManager": "pnpm@10.0.0"
+}

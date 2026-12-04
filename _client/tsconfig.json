@@ -1,0 +1,15 @@
+{
+  "extends": "../_shared/tsconfig.json",
+  "compilerOptions": {
+    "forceConsistentCasingInFileNames": true,
+    "lib": ["esnext", "dom"],
+    "types": ["@ragempcommunity/types-client"],
+    "paths": {
+      "@/shared": ["../_shared/index.ts"],
+      "@/shared/*": ["../_shared/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "typings/**/*.d.ts", "../_shared/**/*.ts", "../_server/src/CharacterSelect/appearence.ts"],
+  "exclude": ["node_modules", "dist"]
+}
